@@ -30,8 +30,6 @@ Open index.html in a modern browser. No build step is required. The demo stores 
 ## Prototype boundary
 This is a front-end demonstration, not a production service. Local Storage is per browser/device, demo passwords are not securely stored, and client-side role checks are not a security boundary. Production use requires a backend, database, password hashing, institutional email verification, server-side authorization, secure sessions, privacy controls and backups. Payment and physical exchange are arranged by students outside the application.
 
-## Assignment 4 SRS
-The existing Assignment 4 SRS is the requirements baseline and was not modified by this implementation update. It was not present in the repository tree when inspected. The original file should be added unchanged if it needs to be versioned here.
 
 ## Team
 - Maaz Ahmad — 25F-3023
